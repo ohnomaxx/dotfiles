@@ -1,6 +1,6 @@
 # Dotfiles
 
-Personal shell, Vim, terminal, desktop, input-method, and editor settings.
+Personal Git, shell, Vim, terminal, desktop, input-method, and editor settings.
 A single repository keeps coordinated changes and machine setup together.
 Downloaded plugins are installed from upstream; they are not submodules.
 
@@ -44,7 +44,7 @@ those links edit the repository, so review `git diff` before committing.
 
 ## Included and excluded
 
-`home/` mirrors destinations under your home directory. It includes Vim, Bash,
+`home/` mirrors destinations under your home directory. It includes Git, Vim, Bash,
 Zsh, Fish, Kitty, Alacritty, Niri, Noctalia, Fcitx5, Micro, htop, Okular, tmux, Fuzzel (Dracula theme), Sublime Text, default
 application associations, and XDG user-directory preferences.
 
@@ -85,3 +85,7 @@ are restored as the invoking user, using that user’s home directory.
 
 With no component flags, the bootstrap prints help and does not restore anything.
 Component restore does not install applications or Vim plugins.
+
+Git settings at `~/.config/git/config` are restored with `--git` (or `--all`):
+user name, Vim as the
+commit editor, and the `logt` alias. No Git credentials are included.

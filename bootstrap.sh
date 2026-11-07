@@ -4,7 +4,7 @@ set -euo pipefail
 
 repo="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 settings="$repo/machines/cachyos-laptop"
-components=(bash zsh fish vim kitty alacritty niri noctalia fcitx5 micro htop fuzzel sublime tmux okular desktop pacman)
+components=(bash zsh fish git vim kitty alacritty niri noctalia fcitx5 micro htop fuzzel sublime tmux okular desktop pacman)
 selected=()
 arguments=("$@")
 apply=false
@@ -115,6 +115,7 @@ link_home() {
 restore_bash()      { link_home .bashrc .bash_profile .bash_logout; }
 restore_zsh()       { link_home .zshrc; }
 restore_fish()      { link_home .config/fish; }
+restore_git()       { link_home .config/git; }
 restore_vim()       { link_home .vimrc .vim; }
 restore_kitty()     { link_home .config/kitty; }
 restore_alacritty() { link_home .config/alacritty; }

@@ -1,0 +1,6 @@
+[user]
+	name = Yushan Wang
+[core]
+	editor = vim
+[alias]
+	logt = log --format='%Cblue%h %Creset%<(20)%an %Cgreen%cd\t%Creset%s' --date=format:'%Y-%m-%d %H:%M'
