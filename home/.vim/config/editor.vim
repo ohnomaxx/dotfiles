@@ -29,7 +29,7 @@ let &t_ZH="\e[3m"
 let &t_ZR="\e[23m"
 
 set colorcolumn=80
-hi ColorColumn ctermbg=darkgrey ctermfg=None
+hi ColorColumn ctermbg=darkgrey ctermfg=white
 augroup user_editor
   autocmd!
   autocmd FileType gitcommit,gitsendemail setlocal colorcolumn=72
