@@ -1,0 +1,54 @@
+Server = https://mirrors.ustc.edu.cn/cachyos/repo/$arch_v4/$repo
+# STARTED AT: 2026-11-04 20:39:25.426502657 +08:00
+# VERSION: 0.33.0
+# ARGS: rate-mirrors --save /tmp/tmp.PyXQU6hLXK cachyos
+# FETCHED MIRRORS: 30
+# MIRRORS LEFT AFTER FILTERING: 30
+# JUMP #1
+# EXPLORING CN
+# VISITED CN
+# BLANK ITERATION
+# 
+
+# TESTING UNLABELED MIRRORS
+# FAILED TO CONNECT TO https://cdn77.cachyos.org/repo/x86_64/cachyos/cachyos.files
+# TOO FEW BYTES LOADED https://cachyos.mirror.sahil.world/repo/
+# SpeedTestResult { speed: 354.3 KB/s; elapsed: 971ms; connection_time: 1.35s }
+# SpeedTestResult { speed: 307.1 KB/s; elapsed: 905ms; connection_time: 1.96s }
+# FAILED TO CONNECT TO https://cdn.lansing2600.org/cachyos/repo/x86_64/cachyos/cachyos.files
+# 
+
+# RE-TESTING TOP MIRRORS
+# TOO FEW BYTES LOADED https://mirror.krfoss.org/cachyos/repo/
+# TOO FEW BYTES LOADED https://mirror5.krfoss.org/cachyos/repo/
+# ==== FAILED TO TEST SPEEDS, RETURNING UNTESTED MIRRORS ====
+Server = https://cdn.lansing2600.org/cachyos/repo/$arch_v4/$repo
+Server = https://cdn77.cachyos.org/repo/$arch_v4/$repo
+Server = https://mirror.lesviallon.fr/cachy/repo/$arch_v4/$repo
+Server = https://mirrors.lansing2600.org/cachyos/repo/$arch_v4/$repo
+Server = https://us-mnz.soulharsh007.dev/cachyos/repo/$arch_v4/$repo
+Server = https://cachyos-mirror.m1k.cloud/repo/$arch_v4/$repo
+Server = https://mirror.pileus.kr/cachyos/repo/$arch_v4/$repo
+Server = https://mirror5.krfoss.org/cachyos/repo/$arch_v4/$repo
+Server = https://us.cachyos.org/repo/$arch_v4/$repo
+Server = https://ca.mirror.cx/cachyos/repo/$arch_v4/$repo
+Server = https://mirror.zyner.org/cachyos/repo/$arch_v4/$repo
+Server = https://nl.mirror.cx/cachyos/repo/$arch_v4/$repo
+Server = https://no.mirror.cx/cachyos/repo/$arch_v4/$repo
+Server = https://at.cachyos.org/repo/$arch_v4/$repo
+Server = https://cachyos.next-works.it/repo/$arch_v4/$repo
+Server = https://mirror.hjk.gg/cachyos/repo/$arch_v4/$repo
+Server = https://mirror.mergedcloud.de/cachyos/repo/$arch_v4/$repo
+Server = https://archlinux.gay/cachy/repo/$arch_v4/$repo
+Server = https://cachyos.mirror.sahil.world/repo/$arch_v4/$repo
+Server = https://mirror.bali0531.hu/repo/$arch_v4/$repo
+Server = https://mirror.cachy-arch.ru/cachyos/repo/$arch_v4/$repo
+Server = https://mirror.limda.net/cachy/repo/$arch_v4/$repo
+Server = https://mirror.lug.umbc.edu/cachyos/repo/$arch_v4/$repo
+Server = https://mirror.rosely.me/cachyos/repo/$arch_v4/$repo
+Server = https://mirror2.keiminem.com/cachyos/repo/$arch_v4/$repo
+Server = https://wan.metrosg.ru/cachyos/repo/$arch_v4/$repo
+Server = https://mirror.hb9hil.org/cachyos/repo/$arch_v4/$repo
+Server = https://mirror.jura12.ru/repo/$arch_v4/$repo
+Server = https://cachyos.doridian.net/repo/$arch_v4/$repo
+Server = https://mirror.krfoss.org/cachyos/repo/$arch_v4/$repo

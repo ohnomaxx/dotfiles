@@ -1,0 +1,35 @@
+# Selected packages; review before installation. Noctalia may need your distro's repository.
+git
+vim
+nodejs
+npm
+fzf
+the_silver_searcher
+bash
+fish
+zsh
+kitty
+alacritty
+niri
+noctalia
+fuzzel
+firefox
+nautilus
+fcitx5
+fcitx5-rime
+fcitx5-chinese-addons
+fcitx5-gtk
+fcitx5-qt
+micro
+htop
+tmux
+clang
+# Additional packages from your configured repositories/AUR:
+sublime-text
+maplemono-nf-cn-unhinted
+okular
+xdg-user-dirs
+ttf-ibmplex-mono-nerd
+# Optional CachyOS integrations:
+# cachyos-fish-config
+# cachyos-zsh-config

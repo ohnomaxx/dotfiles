@@ -1,0 +1,2 @@
+# Install with :CocInstall followed by these extension names.
+coc-clangd

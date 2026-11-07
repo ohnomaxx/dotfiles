@@ -1,0 +1,13 @@
+*~
+*.bak
+*.swp
+*.swo
+.DS_Store
+.env
+.env.*
+/backups/
+/home/.vim/bundle/
+/home/.vim/pathogen/
+/home/.vim/autoload/
+/home/.vim/bin/
+/home/.vim/src/
