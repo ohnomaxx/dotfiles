@@ -124,7 +124,11 @@ restore_fcitx5()    { link_home .config/fcitx5; }
 restore_micro()     { link_home .config/micro; }
 restore_htop()      { link_home .config/htop; }
 restore_fuzzel()    { link_home .config/fuzzel; }
-restore_sublime()   { link_home .config/sublime-text; }
+restore_sublime() {
+  link_home \
+    .config/sublime-text/Packages/User/Preferences.sublime-settings \
+    '.config/sublime-text/Packages/User/Default (Linux).sublime-keymap'
+}
 restore_tmux()      { link_home .config/tmux; }
 restore_okular()    { link_home .config/okularrc .config/okularpartrc; }
 restore_desktop()   { link_home .config/mimeapps.list .config/user-dirs.dirs .config/user-dirs.locale; }

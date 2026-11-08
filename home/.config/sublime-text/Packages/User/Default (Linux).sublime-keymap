@@ -1,0 +1,4 @@
+[
+    { "keys": ["ctrl+q"], "command": "noop" },
+    { "keys": ["ctrl+p"], "command": "exit" }
+]
