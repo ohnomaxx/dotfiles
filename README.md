@@ -28,6 +28,7 @@ those links edit the repository, so review `git diff` before committing.
 - `machines/cachyos-laptop/noctalia/settings.toml` is a snapshot of preferences currently
   stored in `~/.local/state/noctalia/settings.toml`. It contains `eDP-1` monitor and
   lock-screen geometry settings. It is included with `--noctalia` or `--all`.
+  The snapshot replaces the local wallpaper photo with a solid color.
   Stop Noctalia and review/adapt the monitor settings before restoring.
 - Niri's `home/.config/niri/cfg/display.kdl` contains a disabled example monitor block.
   Adapt it to the new machine rather than enabling it unchanged.
@@ -35,10 +36,12 @@ those links edit the repository, so review `git diff` before committing.
   Install the CachyOS configuration packages to reproduce their full behavior.
 - Kitty uses BlexMono Nerd Font Mono (the IBM Plex Mono Nerd Font package).
 - Niri starts Noctalia and fcitx5, and its shortcuts call the applications in the package list.
-- `mimeapps.list` includes Clash Verge protocol associations; omit those if unused.
-- Fcitx5 selects Rime; no personal Rime dictionaries were found in the selected files.
+- The desktop component includes Clash Verge protocol associations and their URL handler.
+  The handler requires Clash Verge at `/usr/bin/clash-verge`.
+- Fcitx5 selects Rime. Its custom patches select the Luna Pinyin schemas and default to simplified characters.
 - Sublime Text uses Maple Mono NF CN; install `maplemono-nf-cn-unhinted`.
 - Coc uses `coc-clangd`; install Clang/clangd and restore the extension in `coc-extensions.txt`.
+  The Vim component installs clangd's user settings to hide array indices and field names in aggregate initializers.
 - Fuzzel uses the Dracula palette from https://github.com/dracula/fuzzel.
 - Micro color themes are included; generated/downloaded syntax definitions are omitted.
 
@@ -49,7 +52,7 @@ Zsh, Fish, Kitty, Alacritty, Niri, Noctalia, Fcitx5, Micro, htop, Okular, tmux, 
 application associations, and XDG user-directory preferences.
 
 Credentials, SSH keys, AWS files, keyrings, browser data, application sessions,
-histories, caches, logs, generated Fish variables, binary dconf settings, Vim
+histories, caches, logs, generated Fish variables, package-provided Fish completions, binary dconf settings, Vim
 plugin checkouts/builds, and old backup files are excluded. Add future config
 files selectively; do not copy your whole home or `.config` directory here.
 
@@ -87,5 +90,5 @@ With no component flags, the bootstrap prints help and does not restore anything
 Component restore does not install applications or Vim plugins.
 
 Git settings at `~/.config/git/config` are restored with `--git` (or `--all`):
-user name, Vim as the
-commit editor, and the `logt` alias. No Git credentials are included.
+user name and email, Vim as the commit editor, and the `logt` alias.
+Review the identity before restoring. No Git credentials are included.

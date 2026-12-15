@@ -116,11 +116,11 @@ restore_bash()      { link_home .bashrc .bash_profile .bash_logout; }
 restore_zsh()       { link_home .zshrc; }
 restore_fish()      { link_home .config/fish; }
 restore_git()       { link_home .config/git; }
-restore_vim()       { link_home .vimrc .vim; }
+restore_vim()       { link_home .vimrc .vim .config/clangd/config.yaml; }
 restore_kitty()     { link_home .config/kitty; }
 restore_alacritty() { link_home .config/alacritty; }
 restore_niri()      { link_home .config/niri; }
-restore_fcitx5()    { link_home .config/fcitx5; }
+restore_fcitx5()    { link_home .config/fcitx5 .local/share/fcitx5/rime; }
 restore_micro()     { link_home .config/micro; }
 restore_htop()      { link_home .config/htop; }
 restore_fuzzel()    { link_home .config/fuzzel; }
@@ -131,7 +131,10 @@ restore_sublime() {
 }
 restore_tmux()      { link_home .config/tmux; }
 restore_okular()    { link_home .config/okularrc .config/okularpartrc; }
-restore_desktop()   { link_home .config/mimeapps.list .config/user-dirs.dirs .config/user-dirs.locale; }
+restore_desktop() {
+  link_home .config/mimeapps.list .config/user-dirs.dirs .config/user-dirs.locale \
+    .local/share/applications/clash-verge-handler.desktop
+}
 
 restore_noctalia() {
   link_home .config/noctalia

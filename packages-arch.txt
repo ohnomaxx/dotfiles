@@ -17,6 +17,7 @@ firefox
 nautilus
 fcitx5
 fcitx5-rime
+rime-luna-pinyin
 fcitx5-chinese-addons
 fcitx5-gtk
 fcitx5-qt
@@ -30,6 +31,9 @@ maplemono-nf-cn-unhinted
 okular
 xdg-user-dirs
 ttf-ibmplex-mono-nerd
+# Optional desktop and Fish integrations:
+# clash-verge-rev
+# sing-box
 # Optional CachyOS integrations:
 # cachyos-fish-config
 # cachyos-zsh-config

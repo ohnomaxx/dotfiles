@@ -48,6 +48,9 @@ mode = "dark"
 source = "community"
 wallpaper_scheme = "m3-content"
 
+[wallpaper]
+fill_color = "primary"
+
 [wallpaper.default]
 path = "color:#FFFAB4"
 
